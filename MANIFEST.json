@@ -2,7 +2,7 @@
   "scope": "Research companion file inventory; ignored .local inputs are excluded",
   "sha256": {
     ".dockerignore": "76c7231b094cf0e9c07c4891fb98cfbe0278c29ce96a923932e8d0787dd161ec",
-    ".github/workflows/companion-pages.yml": "ac33cc2708ff851a10a1ab2d90f5735d1fccc30a9e38d98cb7304a6d61ac4a49",
+    ".github/workflows/companion-pages.yml": "b41707c167af1628b3cf3aedc59b4c4d2b262ac2e9c5034b04652e482a1e9fb3",
     ".gitignore": "6e5d8c7af777f877b9eb707d0549d1ed2225374642eda273a01df368a5df0ecd",
     "CITATION.cff": "3bdbcc79eaf25665daf7b02e65f874c76cdc1b4e4281f2097e8e2d3a30eeef31",
     "CONTRIBUTING.md": "d7c41e4f4d482b10491190cd45588c496349006838140ff1a15d985a209593c0",
